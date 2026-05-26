@@ -1,0 +1,3 @@
+argparse
+pathlib
+pytest>=7.0
